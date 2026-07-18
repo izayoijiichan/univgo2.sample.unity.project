@@ -18,7 +18,7 @@
             {
                 var vgoImporter = new VgoImporter();
 
-                ModelAsset modelAsset = vgoImporter.Load(_LocalFilePath);
+                VgoModelAsset modelAsset = vgoImporter.Load(_LocalFilePath);
 
                 vgoImporter.ReflectSkybox(Camera.main, modelAsset);
 
