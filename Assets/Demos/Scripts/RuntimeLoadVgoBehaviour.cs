@@ -1,28 +1,29 @@
-﻿namespace UniVgoDemos
+﻿#nullable enable
+namespace UniVgoDemos
 {
     using System;
     using System.IO;
     using UnityEngine;
     using UniVgo2;
 
-    public class RuntimeLoadBehaviour : MonoBehaviour
+    public class RuntimeLoadVgoBehaviour : MonoBehaviour
     {
-        [SerializeField]
-        private string _LocalFilePath = null;
+        private readonly VgoImporter _VgoImporter = new VgoImporter();
 
-        private IDisposable _ModelAssetDisposer;
+        [SerializeField]
+        private string _LocalFilePath = string.Empty;
+
+        private IDisposable? _ModelAssetDisposer = null;
         
         private void Start()
         {
             if (File.Exists(_LocalFilePath))
             {
-                var vgoImporter = new VgoImporter();
+                VgoModelAsset vgoModelAsset = _VgoImporter.Load(_LocalFilePath);
 
-                VgoModelAsset modelAsset = vgoImporter.Load(_LocalFilePath);
+                vgoModelAsset.ReflectSkybox(Camera.main);
 
-                vgoImporter.ReflectSkybox(Camera.main, modelAsset);
-
-                _ModelAssetDisposer = modelAsset;
+                _ModelAssetDisposer = vgoModelAsset;
             }
             else
             {

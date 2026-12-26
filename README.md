@@ -1,6 +1,6 @@
-# UniVGO Sample URP Unity Project
+# UniVGO2 + UniVRM Sample Unity Project
 
-URP (Universal Render Pipeline) Unity project with UniVGO set up. Includes demo.
+URP (Universal Render Pipeline) Unity project with UniVGO2 and UniVRM set up. Includes demo.
 
 ___
 
@@ -10,7 +10,7 @@ ___
 |:--|:--:|
 |Unity|6000.7.0f1|
 |UniVGO|2.5.26|
-|VGO|2.5|
+|UniVRM|0.131.5|
 
 ___
 
@@ -31,8 +31,12 @@ ___
 |Installation.md|[English](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Installation.md)|[Japanese](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Installation.ja.md)|
 |Usage.md|[English](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Usage.md)|[Japanese](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Usage.ja.md)|
 
+## UniVRM
+
+[GitHub](https://github.com/vrm-c/UniVRM)
+
 ___
 Last updated: 26 December, 2026  
 Editor: Izayoi Jiichan
 
-*Copyright (C) 2022 Izayoi Jiichan. All Rights Reserved.*
+*Copyright (C) 2021 Izayoi Jiichan. All Rights Reserved.*

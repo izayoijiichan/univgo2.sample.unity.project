@@ -8,6 +8,9 @@
     "com.unity.nuget.newtonsoft-json": "3.2.2",
     "com.unity.render-pipelines.universal": "17.7.0",
     "com.unity.ugui": "2.7.0",
+    "com.vrmc.gltf": "0.131.5",
+    "com.vrmc.univrm": "0.131.5",
+    "com.vrmc.vrm": "0.131.5",
     "jp.lilxyzw.liltoon": "2.3.4",
     "com.unity.modules.accessibility": "1.0.0",
     "com.unity.modules.adaptiveperformance": "1.0.0",
@@ -54,6 +57,7 @@
       "url": "https://package.openupm.com",
       "scopes": [
         "com.izayoi",
+        "com.vrmc",
         "jp.lilxyzw"
       ]
     }
