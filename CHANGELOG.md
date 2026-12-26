@@ -1,5 +1,8 @@
 # Change Log
 
+## [2.5.26] - 2026-12-26
+Added support for UniVGO 2.5.26 version.
+
 ## [2.5.23] - 2026-07-18
 Added support for UniVGO 2.5.23 version.
 

@@ -8,8 +8,8 @@ ___
 
 |name|version|
 |:--|:--:|
-|Unity|6000.5.0f1|
-|UniVGO|2.5.23|
+|Unity|6000.7.0f1|
+|UniVGO|2.5.26|
 |VGO|2.5|
 
 ___
@@ -32,7 +32,7 @@ ___
 |Usage.md|[English](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Usage.md)|[Japanese](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Usage.ja.md)|
 
 ___
-Last updated: 18 July, 2026  
+Last updated: 26 December, 2026  
 Editor: Izayoi Jiichan
 
 *Copyright (C) 2022 Izayoi Jiichan. All Rights Reserved.*
